@@ -1,0 +1,31 @@
+Number of NaN values: 2161
+Number of NaN values after fillna: 0
+Training the model on 80.0% of the data
+SVM f1-score macro: 0.7090
+
+Classification report:
+
+              precision    recall  f1-score   support
+
+           0       0.71      0.82      0.76      4709
+           1       0.76      0.79      0.77      2118
+           2       0.84      0.84      0.84      2232
+           3       0.63      0.50      0.56      1995
+           4       0.81      0.91      0.86      1715
+           5       0.57      0.46      0.51      2611
+           6       0.70      0.64      0.67       620
+
+    accuracy                           0.72     16000
+   macro avg       0.72      0.71      0.71     16000
+weighted avg       0.71      0.72      0.71     16000
+
+
+Confusion matrix:
+
+[[3850  137   62  131   55  430   44]
+ [ 157 1683  100   74   12   76   16]
+ [  99  118 1867   62   12   52   22]
+ [ 352  110  114  991  136  252   40]
+ [  46   11    5   57 1563   33    0]
+ [ 820  140   68  208  135 1189   51]
+ [  81   28   19   42    5   48  397]]

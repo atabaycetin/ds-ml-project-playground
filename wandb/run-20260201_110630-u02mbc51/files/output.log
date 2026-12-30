@@ -1,0 +1,48 @@
+
+Number of NaN values in development dataset: 2161
+
+Number of NaN values after cleansing: 0
+
+Split Balance Difference: 0.0231
+
+Training the model on 80.0% of the data...
+C:\Users\Atabay\miniconda3\Lib\site-packages\sklearn\feature_extraction\text.py:411: UserWarning: Your stop_words may be inconsistent with your preprocessing. Tokenizing the stop words generated tokens ['ha', 'u', 'wa'] not in stop_words.
+  warnings.warn(
+
+SGD f1-score macro: 0.7138
+
+Classification report:
+
+              precision    recall  f1-score   support
+
+           0       0.77      0.76      0.76      4655
+           1       0.71      0.82      0.76      1940
+           2       0.81      0.85      0.83      2248
+           3       0.64      0.54      0.59      1988
+           4       0.78      0.95      0.86      1685
+           5       0.63      0.47      0.54      2603
+           6       0.55      0.81      0.66       605
+
+    accuracy                           0.73     15724
+   macro avg       0.70      0.74      0.71     15724
+weighted avg       0.72      0.73      0.72     15724
+
+
+Confusion matrix:
+
+[[3522  193   99  208   78  449  106]
+ [  62 1587  116   51   24   54   46]
+ [  76  124 1901   53   12   24   58]
+ [ 269  129  122 1082  159  153   74]
+ [  12    8    5   24 1601   28    7]
+ [ 605  159   91  247  165 1230  106]
+ [  26   26   16   28    7   11  491]]
+
+Training the model on the entire dataset...
+
+Evaluating...
+
+Saving submission_u02mbc51_SGD.csv locally
+
+Uploading submission_u02mbc51_SGD.csv to WanDB
+wandb: WARNING Linked 1 file into the W&B run directory (hardlinks); call wandb.save again to sync new files.

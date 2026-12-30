@@ -1,0 +1,92 @@
+
+Number of NaN values in development dataset: 2161
+
+Number of NaN values after cleansing: 0
+
+Split Balance Difference: 0.0231
+
+Training the model on 80.0% of the data...
+
+LR f1-score macro: 0.6897
+
+Classification report:
+
+              precision    recall  f1-score   support
+
+           0       0.80      0.65      0.72      4655
+           1       0.70      0.78      0.74      1940
+           2       0.79      0.82      0.80      2248
+           3       0.57      0.56      0.56      1988
+           4       0.76      0.93      0.84      1685
+           5       0.57      0.50      0.53      2603
+           6       0.50      0.86      0.64       605
+
+    accuracy                           0.69     15724
+   macro avg       0.67      0.73      0.69     15724
+weighted avg       0.70      0.69      0.69     15724
+
+
+Confusion matrix:
+
+[[3048  234  122  304  120  679  148]
+ [  51 1522  138   83   21   65   60]
+ [  71  117 1847   95   12   30   76]
+ [ 206  125  122 1104  169  174   88]
+ [  13   12    8   45 1575   26    6]
+ [ 428  158  104  289  178 1310  136]
+ [  10   12    9   28    5   20  521]]
+
+Training the model on the entire dataset...
+Traceback (most recent call last):
+  File "C:\Users\Atabay\PycharmProjects\ds_and_ml_project\test_models\main_lr.py", line 160, in <module>
+    pipeline_lr.fit(X, y)
+  File "C:\Users\Atabay\miniconda3\Lib\site-packages\sklearn\base.py", line 1336, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Atabay\miniconda3\Lib\site-packages\sklearn\pipeline.py", line 613, in fit
+    Xt = self._fit(X, y, routed_params, raw_params=params)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Atabay\miniconda3\Lib\site-packages\sklearn\pipeline.py", line 547, in _fit
+    X, fitted_transformer = fit_transform_one_cached(
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Atabay\miniconda3\Lib\site-packages\joblib\memory.py", line 326, in __call__
+    return self.func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Atabay\miniconda3\Lib\site-packages\sklearn\pipeline.py", line 1484, in _fit_transform_one
+    res = transformer.fit_transform(X, y, **params.get("fit_transform", {}))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Atabay\miniconda3\Lib\site-packages\sklearn\utils\_set_output.py", line 316, in wrapped
+    data_to_wrap = f(self, X, *args, **kwargs)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Atabay\miniconda3\Lib\site-packages\sklearn\pipeline.py", line 1907, in fit_transform
+    results = self._parallel_func(X, y, _fit_transform_one, routed_params)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Atabay\miniconda3\Lib\site-packages\sklearn\pipeline.py", line 1929, in _parallel_func
+    return Parallel(n_jobs=self.n_jobs)(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Atabay\miniconda3\Lib\site-packages\sklearn\utils\parallel.py", line 91, in __call__
+    return super().__call__(iterable_with_config_and_warning_filters)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Atabay\miniconda3\Lib\site-packages\joblib\parallel.py", line 1986, in __call__
+    return output if self.return_generator else list(output)
+                                                ^^^^^^^^^^^^
+  File "C:\Users\Atabay\miniconda3\Lib\site-packages\joblib\parallel.py", line 1914, in _get_sequential_output
+    res = func(*args, **kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Atabay\miniconda3\Lib\site-packages\sklearn\utils\parallel.py", line 184, in __call__
+    return self.function(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Atabay\miniconda3\Lib\site-packages\sklearn\pipeline.py", line 1484, in _fit_transform_one
+    res = transformer.fit_transform(X, y, **params.get("fit_transform", {}))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Atabay\miniconda3\Lib\site-packages\sklearn\feature_extraction\text.py", line 2104, in fit_transform
+    X = super().fit_transform(raw_documents)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Atabay\miniconda3\Lib\site-packages\sklearn\base.py", line 1336, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Atabay\miniconda3\Lib\site-packages\sklearn\feature_extraction\text.py", line 1386, in fit_transform
+    vocabulary, X = self._count_vocab(raw_documents, self.fixed_vocabulary_)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Atabay\miniconda3\Lib\site-packages\sklearn\feature_extraction\text.py", line None, in _count_vocab
+KeyboardInterrupt

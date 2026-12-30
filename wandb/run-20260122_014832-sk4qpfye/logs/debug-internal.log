@@ -1,0 +1,15 @@
+{"time":"2026-01-22T01:48:35.9641073+01:00","level":"INFO","msg":"stream: starting","core version":"0.24.0"}
+{"time":"2026-01-22T01:48:36.4813444+01:00","level":"INFO","msg":"stream: created new stream","id":"sk4qpfye"}
+{"time":"2026-01-22T01:48:36.4813444+01:00","level":"INFO","msg":"handler: started","stream_id":"sk4qpfye"}
+{"time":"2026-01-22T01:48:36.4823893+01:00","level":"INFO","msg":"stream: started","id":"sk4qpfye"}
+{"time":"2026-01-22T01:48:36.4823893+01:00","level":"INFO","msg":"sender: started","stream_id":"sk4qpfye"}
+{"time":"2026-01-22T01:48:36.4823893+01:00","level":"INFO","msg":"writer: started","stream_id":"sk4qpfye"}
+{"time":"2026-01-22T01:51:12.7373523+01:00","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/graphql\": context deadline exceeded"}
+{"time":"2026-01-22T01:51:12.784525+01:00","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/graphql\": context deadline exceeded (Client.Timeout exceeded while awaiting headers)"}
+{"time":"2026-01-22T01:51:13.2851001+01:00","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/graphql\": context deadline exceeded (Client.Timeout exceeded while awaiting headers)"}
+{"time":"2026-01-22T01:51:28.9353639+01:00","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2026-01-22T01:51:34.3793221+01:00","level":"INFO","msg":"handler: operation stats","stats":{}}
+{"time":"2026-01-22T01:51:34.3851825+01:00","level":"INFO","msg":"stream: closing","id":"sk4qpfye"}
+{"time":"2026-01-22T01:51:34.3851825+01:00","level":"INFO","msg":"handler: closed","stream_id":"sk4qpfye"}
+{"time":"2026-01-22T01:51:34.3867473+01:00","level":"INFO","msg":"sender: closed","stream_id":"sk4qpfye"}
+{"time":"2026-01-22T01:51:34.3867473+01:00","level":"INFO","msg":"stream: closed","id":"sk4qpfye"}

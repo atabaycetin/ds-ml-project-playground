@@ -1,0 +1,41 @@
+Voting Classifier f1-score macro: 0.7159
+
+Classification report:
+
+              precision    recall  f1-score   support
+
+           0       0.74      0.78      0.76      4709
+           1       0.75      0.81      0.78      2118
+           2       0.82      0.84      0.83      2232
+           3       0.62      0.51      0.56      1995
+           4       0.80      0.93      0.86      1715
+           5       0.58      0.47      0.52      2611
+           6       0.64      0.78      0.70       620
+
+    accuracy                           0.72     16000
+   macro avg       0.71      0.73      0.72     16000
+weighted avg       0.72      0.72      0.72     16000
+Traceback (most recent call last):
+  File "C:\Users\Atabay\PycharmProjects\ds_and_ml_project\main.py", line 148, in <module>
+    predictions = model.predict(X_eval)
+                  ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Atabay\miniconda3\Lib\site-packages\sklearn\ensemble\_voting.py", line 422, in predict
+    maj = np.argmax(self.predict_proba(X), axis=1)
+                    ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Atabay\miniconda3\Lib\site-packages\sklearn\ensemble\_voting.py", line 463, in predict_proba
+    self._collect_probas(X), axis=0, weights=self._weights_not_none
+    ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Atabay\miniconda3\Lib\site-packages\sklearn\ensemble\_voting.py", line 438, in _collect_probas
+    return np.asarray([clf.predict_proba(X) for clf in self.estimators_])
+                       ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Atabay\miniconda3\Lib\site-packages\sklearn\pipeline.py", line 858, in predict_proba
+    Xt = transform.transform(Xt)
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Atabay\miniconda3\Lib\site-packages\sklearn\feature_extraction\text.py", line 2128, in transform
+    X = super().transform(raw_documents)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Atabay\miniconda3\Lib\site-packages\sklearn\feature_extraction\text.py", line 1431, in transform
+    _, X = self._count_vocab(raw_documents, fixed_vocab=True)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Atabay\miniconda3\Lib\site-packages\sklearn\feature_extraction\text.py", line None, in _count_vocab
+KeyboardInterrupt

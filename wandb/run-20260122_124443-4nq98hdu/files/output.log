@@ -1,0 +1,50 @@
+Training the model on 80.0% of the data
+[LightGBM] [Info] Auto-choosing col-wise multi-threading, the overhead of testing was 0.465732 seconds.
+You can set `force_col_wise=true` to remove the overhead.
+[LightGBM] [Info] Total Bins 430124
+[LightGBM] [Info] Number of data points in the train set: 63997, number of used features: 12906
+[LightGBM] [Info] Start training from score -1.945910
+[LightGBM] [Info] Start training from score -1.945910
+[LightGBM] [Info] Start training from score -1.945910
+[LightGBM] [Info] Start training from score -1.945910
+[LightGBM] [Info] Start training from score -1.945910
+[LightGBM] [Info] Start training from score -1.945910
+[LightGBM] [Info] Start training from score -1.945910
+C:\Users\Atabay\miniconda3\Lib\site-packages\sklearn\utils\validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+LGBM f1-score macro: 0.6811
+
+Classification report:
+
+              precision    recall  f1-score   support
+
+           0       0.77      0.64      0.70      4709
+           1       0.72      0.80      0.76      2118
+           2       0.79      0.80      0.80      2232
+           3       0.54      0.52      0.53      1995
+           4       0.76      0.91      0.83      1715
+           5       0.53      0.52      0.52      2611
+           6       0.51      0.84      0.64       620
+
+    accuracy                           0.68     16000
+   macro avg       0.66      0.72      0.68     16000
+weighted avg       0.69      0.68      0.68     16000
+
+Training the model on the entire dataset
+[LightGBM] [Info] Auto-choosing col-wise multi-threading, the overhead of testing was 0.698508 seconds.
+You can set `force_col_wise=true` to remove the overhead.
+[LightGBM] [Info] Total Bins 538344
+[LightGBM] [Info] Number of data points in the train set: 79997, number of used features: 15907
+[LightGBM] [Info] Start training from score -1.945910
+[LightGBM] [Info] Start training from score -1.945910
+[LightGBM] [Info] Start training from score -1.945910
+[LightGBM] [Info] Start training from score -1.945910
+[LightGBM] [Info] Start training from score -1.945910
+[LightGBM] [Info] Start training from score -1.945910
+[LightGBM] [Info] Start training from score -1.945910
+Evaluating
+C:\Users\Atabay\miniconda3\Lib\site-packages\sklearn\utils\validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+Saving submission.csv locally
+Uploading submission.csv to WanDB
+[34m[1mwandb[0m: [33mWARNING[0m Linked 1 file into the W&B run directory (hardlinks); call wandb.save again to sync new files.

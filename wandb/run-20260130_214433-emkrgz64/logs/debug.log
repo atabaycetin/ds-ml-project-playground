@@ -1,0 +1,37 @@
+2026-01-30 21:44:33,582 INFO    MainThread:2124 [wandb_setup.py:_flush():81] Current SDK version is 0.24.0
+2026-01-30 21:44:33,582 INFO    MainThread:2124 [wandb_setup.py:_flush():81] Configure stats pid to 2124
+2026-01-30 21:44:33,582 INFO    MainThread:2124 [wandb_setup.py:_flush():81] Loading settings from environment variables
+2026-01-30 21:44:33,583 INFO    MainThread:2124 [wandb_init.py:setup_run_log_directory():717] Logging user logs to c:\Users\Atabay\PycharmProjects\ds_and_ml_project\wandb\run-20260130_214433-emkrgz64\logs\debug.log
+2026-01-30 21:44:33,583 INFO    MainThread:2124 [wandb_init.py:setup_run_log_directory():718] Logging internal logs to c:\Users\Atabay\PycharmProjects\ds_and_ml_project\wandb\run-20260130_214433-emkrgz64\logs\debug-internal.log
+2026-01-30 21:44:33,583 INFO    MainThread:2124 [wandb_init.py:monkeypatch_ipython():636] configuring jupyter hooks <wandb.sdk.wandb_init._WandbInit object at 0x000001987A53B140>
+2026-01-30 21:44:33,584 INFO    MainThread:2124 [wandb_init.py:init():844] calling init triggers
+2026-01-30 21:44:33,584 INFO    MainThread:2124 [wandb_init.py:init():849] wandb.init called with sweep_config: {}
+config: {'project_name': 'DSML - Assignment', 'model_name': 'LinearSVC', 'seed': 42, 'test_size': 0.2, 'preproc_dev': True, 'preproc_eval': True, 'tfidf_word_stopwords': 'english', 'tfidf_analyzer1': 'word', 'tfidf_analyzer2': 'char_wb', 'tfidf_word_ngram': (1, 4), 'tfidf_char_ngram': (3, 5), 'tfidf_word_min_df': 3, 'tfidf_char_min_df': 3, 'tfidf_word_max_df': 1.0, 'tfidf_char_max_df': 1.0, 'tfidf_word_sublinear_tf': True, 'tfidf_char_sublinear_tf': True, 'svm_class_weight': 'balanced', 'svm_C': 0.1, 'CCCV_n_jobs': 4, 'save_submission': True, '_wandb': {'code_path': 'c:/Users/Atabay/PycharmProjects/ds_and_ml_project/main_svm.ipynb'}}
+2026-01-30 21:44:33,584 INFO    MainThread:2124 [wandb_init.py:init():892] starting backend
+2026-01-30 21:44:36,321 INFO    MainThread:2124 [wandb_init.py:init():895] sending inform_init request
+2026-01-30 21:44:36,363 INFO    MainThread:2124 [wandb_init.py:init():903] backend started and connected
+2026-01-30 21:44:36,460 INFO    MainThread:2124 [wandb_run.py:_label_probe_notebook():1334] probe notebook
+2026-01-30 21:44:36,462 INFO    MainThread:2124 [wandb_init.py:init():973] updated telemetry
+2026-01-30 21:44:36,838 INFO    MainThread:2124 [wandb_init.py:init():997] communicating run to backend with 90.0 second timeout
+2026-01-30 21:44:38,046 INFO    MainThread:2124 [wandb_init.py:init():1044] starting run threads in backend
+2026-01-30 21:44:38,764 INFO    MainThread:2124 [wandb_run.py:_console_start():2529] atexit reg
+2026-01-30 21:44:38,764 INFO    MainThread:2124 [wandb_run.py:_redirect():2377] redirect: wrap_raw
+2026-01-30 21:44:38,764 INFO    MainThread:2124 [wandb_run.py:_redirect():2446] Wrapping output streams.
+2026-01-30 21:44:38,764 INFO    MainThread:2124 [wandb_run.py:_redirect():2469] Redirects installed.
+2026-01-30 21:44:38,777 INFO    MainThread:2124 [wandb_init.py:init():1084] run started, returning control to user process
+2026-01-30 21:44:47,712 INFO    MainThread:2124 [wandb_init.py:_post_run_cell_hook():606] [no run ID] resuming backend
+2026-01-30 21:46:23,227 INFO    MainThread:2124 [jupyter.py:_save_ipynb():371] [no run ID] looking for notebook: c:\Users\Atabay\PycharmProjects\ds_and_ml_project\main_svm.ipynb
+2026-01-30 21:46:24,747 INFO    MainThread:2124 [wandb_run.py:_config_callback():1404] config_cb None None {'_wandb': {'code_path': 'source-DSML_-_Assignment-c__Users_Atabay_PycharmProjects_ds_and_ml_project_main_svm.ipynb'}}
+2026-01-30 21:46:24,747 INFO    MainThread:2124 [wandb_init.py:_pre_run_cell_hook():592] [no run ID] saved code: <Artifact source-DSML_-_Assignment-c__Users_Atabay_PycharmProjects_ds_and_ml_project_main_svm.ipynb>
+2026-01-30 21:46:24,748 INFO    MainThread:2124 [wandb_init.py:_pre_run_cell_hook():595] [no run ID] pausing backend
+2026-01-30 21:46:25,084 INFO    MainThread:2124 [wandb_run.py:_finish():2295] finishing run s349501-politecnico-di-torino/DSML - Assignment/emkrgz64
+2026-01-30 21:46:25,760 INFO    MainThread:2124 [jupyter.py:save_history():464] saving 80 cells to _session_history.ipynb
+2026-01-30 21:46:25,762 INFO    MainThread:2124 [wandb_run.py:_config_callback():1404] config_cb ('_wandb', 'session_history') code\_session_history.ipynb None
+2026-01-30 21:46:25,775 INFO    MainThread:2124 [jupyter.py:_save_ipynb():371] looking for notebook: c:\Users\Atabay\PycharmProjects\ds_and_ml_project\main_svm.ipynb
+2026-01-30 21:46:25,950 INFO    MainThread:2124 [wandb_run.py:_config_callback():1404] config_cb None None {'_wandb': {'code_path': 'source-DSML_-_Assignment-c__Users_Atabay_PycharmProjects_ds_and_ml_project_main_svm.ipynb'}}
+2026-01-30 21:46:25,951 INFO    MainThread:2124 [wandb_init.py:_jupyter_teardown():620] saved code and history: <Artifact source-DSML_-_Assignment-c__Users_Atabay_PycharmProjects_ds_and_ml_project_main_svm.ipynb>
+2026-01-30 21:46:25,952 INFO    MainThread:2124 [wandb_init.py:_jupyter_teardown():621] cleaning up jupyter logic
+2026-01-30 21:46:25,952 INFO    MainThread:2124 [wandb_run.py:_atexit_cleanup():2494] got exitcode: 0
+2026-01-30 21:46:25,952 INFO    MainThread:2124 [wandb_run.py:_restore():2476] restore
+2026-01-30 21:46:25,952 INFO    MainThread:2124 [wandb_run.py:_restore():2482] restore done
+2026-01-30 21:46:30,788 INFO    MainThread:2124 [wandb_run.py:_footer_sync_info():3870] logging synced files

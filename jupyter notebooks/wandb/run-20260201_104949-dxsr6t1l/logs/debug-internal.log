@@ -1,0 +1,8 @@
+{"time":"2026-02-01T10:49:53.9203746+01:00","level":"INFO","msg":"stream: starting","core version":"0.24.0"}
+{"time":"2026-02-01T10:49:54.4290014+01:00","level":"INFO","msg":"stream: created new stream","id":"dxsr6t1l"}
+{"time":"2026-02-01T10:49:54.4290014+01:00","level":"INFO","msg":"handler: started","stream_id":"dxsr6t1l"}
+{"time":"2026-02-01T10:49:54.4295304+01:00","level":"INFO","msg":"stream: started","id":"dxsr6t1l"}
+{"time":"2026-02-01T10:49:54.4295304+01:00","level":"INFO","msg":"sender: started","stream_id":"dxsr6t1l"}
+{"time":"2026-02-01T10:49:54.4295304+01:00","level":"INFO","msg":"writer: started","stream_id":"dxsr6t1l"}
+{"time":"2026-02-01T10:49:54.7813456+01:00","level":"ERROR","msg":"git repo not found","error":"repository does not exist"}
+{"time":"2026-02-01T20:04:03.0832538+01:00","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/files/s349501-politecnico-di-torino/DSML-Assignment/dxsr6t1l/file_stream\": read tcp 192.168.1.71:49626->35.186.228.49:443: wsarecv: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond."}

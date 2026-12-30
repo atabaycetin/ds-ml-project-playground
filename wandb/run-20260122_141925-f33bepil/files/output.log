@@ -1,0 +1,60 @@
+Training the model on 80.0% of the data
+[LightGBM] [Info] Auto-choosing col-wise multi-threading, the overhead of testing was 6.711680 seconds.
+You can set `force_col_wise=true` to remove the overhead.
+[LightGBM] [Info] Total Bins 4036255
+[LightGBM] [Info] Number of data points in the train set: 63997, number of used features: 60184
+[LightGBM] [Info] Start training from score -1.945910
+[LightGBM] [Info] Start training from score -1.945910
+[LightGBM] [Info] Start training from score -1.945910
+[LightGBM] [Info] Start training from score -1.945910
+[LightGBM] [Info] Start training from score -1.945910
+[LightGBM] [Info] Start training from score -1.945910
+[LightGBM] [Info] Start training from score -1.945910
+C:\Users\Atabay\miniconda3\Lib\site-packages\sklearn\utils\validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+LGBM f1-score macro: 0.7092
+
+Classification report:
+
+              precision    recall  f1-score   support
+
+           0       0.81      0.68      0.74      4709
+           1       0.73      0.81      0.77      2118
+           2       0.83      0.82      0.83      2232
+           3       0.55      0.56      0.56      1995
+           4       0.78      0.92      0.84      1715
+           5       0.57      0.54      0.55      2611
+           6       0.57      0.83      0.67       620
+
+    accuracy                           0.71     16000
+   macro avg       0.69      0.74      0.71     16000
+weighted avg       0.72      0.71      0.71     16000
+
+
+Confusion matrix:
+
+[[3200  182   89  358   78  679  123]
+ [  59 1725   97   93   22   74   48]
+ [  49  140 1840   91   16   40   56]
+ [ 177  127  113 1126  172  209   71]
+ [  12    9    3   72 1585   31    3]
+ [ 450  160   67  275  160 1405   94]
+ [  28   13   14   26    7   17  515]]
+Training the model on the entire dataset
+[LightGBM] [Info] Auto-choosing col-wise multi-threading, the overhead of testing was 9.498235 seconds.
+You can set `force_col_wise=true` to remove the overhead.
+[LightGBM] [Info] Total Bins 4623170
+[LightGBM] [Info] Number of data points in the train set: 79997, number of used features: 67436
+[LightGBM] [Info] Start training from score -1.945910
+[LightGBM] [Info] Start training from score -1.945910
+[LightGBM] [Info] Start training from score -1.945910
+[LightGBM] [Info] Start training from score -1.945910
+[LightGBM] [Info] Start training from score -1.945910
+[LightGBM] [Info] Start training from score -1.945910
+[LightGBM] [Info] Start training from score -1.945910
+Evaluating
+C:\Users\Atabay\miniconda3\Lib\site-packages\sklearn\utils\validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+Saving submission.csv locally
+Uploading submission.csv to WanDB
+[34m[1mwandb[0m: [33mWARNING[0m Linked 1 file into the W&B run directory (hardlinks); call wandb.save again to sync new files.

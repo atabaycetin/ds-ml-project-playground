@@ -1,0 +1,161 @@
+import re
+import html
+import torch
+import wandb
+import random
+import numpy as np
+import pandas as pd
+
+from sklearn.model_selection import train_test_split
+from sklearn.pipeline import Pipeline
+from sklearn.feature_extraction.text import TfidfVectorizer
+from sklearn.metrics import f1_score, classification_report, confusion_matrix
+from lightgbm import LGBMClassifier
+
+import nltk
+from nltk.corpus import stopwords as sw
+# Ensure stopwords are downloaded
+try:
+    sw.words('english')
+except LookupError:
+    nltk.download('stopwords')
+
+# set to true if you want to save to wandb
+wandb_flag = True
+
+run_config = {
+    "project_name": "DSML - Assignment",
+    "model_name": "LGBMClassifier",
+    "preproc_dev": True,
+    "preproc_eval": True,
+    "seed": 42,
+    "test_size": 0.2,
+    "tfidf_ngram": (1, 3),
+    "tfidf_min_df": 3,
+    "lgbm_num_leaves": 31,
+    "lgbm_learning_rate": 0.1,
+    "lgbm_n_estimators": 100,
+    "lgbm_class_weight": "balanced"
+}
+
+
+# set all seeds
+SEED = run_config["seed"]
+random.seed(SEED)
+np.random.seed(SEED)
+torch.manual_seed(SEED)
+if torch.cuda.is_available(): torch.cuda.manual_seed_all(SEED)
+
+
+def clean_html(line: str):
+    return html.unescape(line)
+
+def clean_text(line: str):
+    if pd.isna(line):
+        return ""
+    line = clean_html(line)
+    line = re.sub(r"[^a-zA-Z0-9\s'-]", ' ', line)
+    
+    return line
+
+
+# read development.csv
+df_dev = pd.read_csv('development.csv')
+
+# fill the rows that contain NaN values with empty string ""
+df_dev = df_dev.fillna("")
+
+# they are all strings. Let's convert them
+df_dev['source'] = df_dev['source'].astype("string")
+df_dev['title'] = df_dev['title'].astype("string")
+df_dev['article'] = df_dev['article'].astype("string")
+
+# Simple text concatenation (no cleaning function in your provided snippet)
+X = df_dev['source'].apply(clean_text) + " " + \
+    df_dev['title'].apply(clean_text) + " " + \
+    df_dev['article'].apply(clean_text)
+y = df_dev['label']
+
+X_train, X_test, y_train, y_test = train_test_split(
+    X, y, 
+    test_size=run_config["test_size"], 
+    random_state=SEED, 
+    stratify=y
+)
+
+pipeline_lgbm = Pipeline([
+    ('tfidf', TfidfVectorizer(ngram_range=run_config["tfidf_ngram"], min_df=run_config["tfidf_min_df"], stop_words=sw.words('english'))),
+    ('clf', LGBMClassifier( num_leaves=run_config["lgbm_num_leaves"],
+                            learning_rate=run_config["lgbm_learning_rate"],
+                            n_estimators=run_config["lgbm_n_estimators"],
+                            class_weight=run_config["lgbm_class_weight"],
+                            random_state=SEED,
+                            n_jobs=-1,
+                            ))
+                            ])
+
+model = pipeline_lgbm
+run_config["model_name"] = type(model.named_steps['clf']).__name__
+
+if wandb_flag:
+    # initialize wandb
+    wandb.init(
+        project=run_config["project_name"], 
+        config=run_config, 
+        name=f"{run_config['model_name']}",
+        save_code=True
+    )
+    if wandb.run:
+        run_config.update(wandb.config) # I'm planning to use sweeps
+
+print(f"Training the model on {(1-run_config['test_size'])*100}% of the data")
+
+# run the model on test set
+model.fit(X_train, y_train)
+
+val_preds = model.predict(X_test)
+
+f1_macro = f1_score(y_test, val_preds, average='macro')
+c_mat = confusion_matrix(y_test, val_preds)
+
+print(f"LGBM f1-score macro: {f1_macro:.4f}")
+print("\nClassification report:\n")
+print(classification_report(y_test, val_preds))
+print("\Confusion matrix:\n")
+print(c_mat)
+
+if wandb_flag:
+    wandb.log({
+        "f1_macro": f1_macro,
+        "classification_report": classification_report(y_test, val_preds, output_dict=True),
+        "confusion_matrix": c_mat
+    })
+
+# evaluate on evaluation.csv and create submission.csv
+df_eval = pd.read_csv('evaluation.csv')
+df_eval = df_eval.fillna("")
+
+X_eval = (
+    df_eval['source'].apply(clean_text) + " " + 
+    df_eval['title'].apply(clean_text) + " " + 
+    df_eval['article'].apply(clean_text)
+)
+
+print("Training the model on the entire dataset")
+model.fit(X, y)
+
+print("Evaluating")
+predictions = model.predict(X_eval)
+
+submission = pd.DataFrame({
+    'Id': df_eval['Id'],
+    'Predicted': predictions
+})
+
+print("Saving submission.csv locally")
+submission.to_csv('submission_lightgbm.csv', index=False)
+
+if wandb_flag:
+    print("Uploading submission.csv to WanDB")
+    wandb.save('submission_lightgbm.csv')
+    wandb.finish()

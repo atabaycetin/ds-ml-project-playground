@@ -1,0 +1,47 @@
+{
+  "os":  "Windows-11-10.0.26100-SP0",
+  "python":  "CPython 3.12.3",
+  "startedAt":  "2026-01-27T01:52:30.634668Z",
+  "args":  [
+    "--save_submission=False",
+    "--svm_C=0.5315065030794041",
+    "--tfidf_char_max_df=1",
+    "--tfidf_char_min_df=5",
+    "--tfidf_char_ngram=[2, 4]",
+    "--tfidf_word_max_df=0.85",
+    "--tfidf_word_min_df=3",
+    "--tfidf_word_ngram=[1, 5]",
+    "--tfidf_word_stopwords=None"
+  ],
+  "program":  "c:\\Users\\Atabay\\PycharmProjects\\ds_and_ml_project\\main_svm.py",
+  "codePath":  "main_svm.py",
+  "codePathLocal":  "main_svm.py",
+  "email":  "s349501@studenti.polito.it",
+  "root":  "c:\\Users\\Atabay\\PycharmProjects\\ds_and_ml_project",
+  "host":  "Atabay",
+  "executable":  "C:\\Users\\Atabay\\miniconda3\\python.exe",
+  "cpu_count":  8,
+  "cpu_count_logical":  16,
+  "gpu":  "NVIDIA GeForce RTX 3060 Laptop GPU",
+  "gpu_count":  1,
+  "disk":  {
+    "/":  {
+      "total":  "498810802176",
+      "used":  "428183891968"
+    }
+  },
+  "memory":  {
+    "total":  "34088165376"
+  },
+  "gpu_nvidia":  [
+    {
+      "name":  "NVIDIA GeForce RTX 3060 Laptop GPU",
+      "memoryTotal":  "6442450944",
+      "cudaCores":  3840,
+      "architecture":  "Ampere",
+      "uuid":  "GPU-d825e4c1-1e59-6db2-910f-dad7b77a8e9e"
+    }
+  ],
+  "cudaVersion":  "12.8",
+  "writerId":  "fpemutxr4g1m5d50o0zoa000vskq3cgu"
+}

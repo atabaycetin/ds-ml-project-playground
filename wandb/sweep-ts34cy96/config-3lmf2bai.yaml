@@ -1,0 +1,24 @@
+wandb_version: 1
+
+save_submission:
+  value: false
+svm_C:
+  value: 0.5773834243975086
+tfidf_char_max_df:
+  value: 0.85
+tfidf_char_min_df:
+  value: 5
+tfidf_char_ngram:
+  value:
+  - 3
+  - 6
+tfidf_word_max_df:
+  value: 1
+tfidf_word_min_df:
+  value: 3
+tfidf_word_ngram:
+  value:
+  - 1
+  - 5
+tfidf_word_stopwords:
+  value: None

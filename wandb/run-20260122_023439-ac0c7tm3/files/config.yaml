@@ -1,0 +1,87 @@
+_wandb:
+    value:
+        cli_version: 0.24.0
+        e:
+            ozxqy7qon7ns5lkmwcc13l84m58o7epo:
+                codePath: main.py
+                codePathLocal: main.py
+                cpu_count: 8
+                cpu_count_logical: 16
+                cudaVersion: "12.8"
+                disk:
+                    /:
+                        total: "498810802176"
+                        used: "433298776064"
+                email: s349501@studenti.polito.it
+                executable: C:\Users\Atabay\miniconda3\python.exe
+                gpu: NVIDIA GeForce RTX 3060 Laptop GPU
+                gpu_count: 1
+                gpu_nvidia:
+                    - architecture: Ampere
+                      cudaCores: 3840
+                      memoryTotal: "6442450944"
+                      name: NVIDIA GeForce RTX 3060 Laptop GPU
+                      uuid: GPU-d825e4c1-1e59-6db2-910f-dad7b77a8e9e
+                host: Atabay
+                memory:
+                    total: "34088165376"
+                os: Windows-11-10.0.26100-SP0
+                program: C:\Users\Atabay\PycharmProjects\ds_and_ml_project\main.py
+                python: CPython 3.12.3
+                root: C:\Users\Atabay\PycharmProjects\ds_and_ml_project
+                startedAt: "2026-01-22T01:34:39.861967Z"
+                writerId: ozxqy7qon7ns5lkmwcc13l84m58o7epo
+        m: []
+        python_version: 3.12.3
+        t:
+            "1":
+                - 1
+                - 5
+                - 53
+            "2":
+                - 1
+                - 5
+                - 53
+            "3":
+                - 2
+                - 3
+                - 13
+                - 16
+            "4": 3.12.3
+            "5": 0.24.0
+            "8":
+                - 3
+            "12": 0.24.0
+            "13": windows-amd64
+lr_max_iter:
+    value: 1000
+lr_min_df:
+    value: 3
+lr_ngram:
+    value:
+        - 1
+        - 2
+model_name:
+    value: VotingClassifier
+project_name:
+    value: DSML - Assignment
+seed:
+    value: 42
+sgd_min_df:
+    value: 5
+sgd_ngram:
+    value:
+        - 3
+        - 5
+svm_min_df:
+    value: 3
+svm_ngram:
+    value:
+        - 1
+        - 3
+test_size:
+    value: 0.2
+tfid_analyzer:
+    value: char
+voting_method:
+    value: soft

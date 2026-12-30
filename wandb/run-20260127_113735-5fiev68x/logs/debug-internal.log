@@ -1,0 +1,12 @@
+{"time":"2026-01-27T11:37:37.5963689+01:00","level":"INFO","msg":"stream: starting","core version":"0.24.0"}
+{"time":"2026-01-27T11:37:37.9437281+01:00","level":"INFO","msg":"stream: created new stream","id":"5fiev68x"}
+{"time":"2026-01-27T11:37:37.9437281+01:00","level":"INFO","msg":"handler: started","stream_id":"5fiev68x"}
+{"time":"2026-01-27T11:37:37.9447784+01:00","level":"INFO","msg":"stream: started","id":"5fiev68x"}
+{"time":"2026-01-27T11:37:37.9453425+01:00","level":"INFO","msg":"writer: started","stream_id":"5fiev68x"}
+{"time":"2026-01-27T11:37:37.9453425+01:00","level":"INFO","msg":"sender: started","stream_id":"5fiev68x"}
+{"time":"2026-01-27T11:37:38.201959+01:00","level":"ERROR","msg":"git repo not found","error":"repository does not exist"}
+{"time":"2026-01-27T11:39:53.2005168+01:00","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-01-27T11:40:08.200686+01:00","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-01-27T11:40:23.2005149+01:00","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-01-27T11:40:38.2004762+01:00","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-01-27T11:40:53.2011721+01:00","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}

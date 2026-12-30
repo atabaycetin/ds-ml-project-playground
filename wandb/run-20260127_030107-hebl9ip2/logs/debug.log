@@ -1,0 +1,22 @@
+2026-01-27 03:01:07,586 INFO    MainThread:37036 [wandb_setup.py:_flush():81] Current SDK version is 0.24.0
+2026-01-27 03:01:07,586 INFO    MainThread:37036 [wandb_setup.py:_flush():81] Configure stats pid to 37036
+2026-01-27 03:01:07,586 INFO    MainThread:37036 [wandb_setup.py:_flush():81] Loading settings from environment variables
+2026-01-27 03:01:07,586 INFO    MainThread:37036 [wandb_init.py:setup_run_log_directory():717] Logging user logs to c:\Users\Atabay\PycharmProjects\ds_and_ml_project\wandb\run-20260127_030107-hebl9ip2\logs\debug.log
+2026-01-27 03:01:07,586 INFO    MainThread:37036 [wandb_init.py:setup_run_log_directory():718] Logging internal logs to c:\Users\Atabay\PycharmProjects\ds_and_ml_project\wandb\run-20260127_030107-hebl9ip2\logs\debug-internal.log
+2026-01-27 03:01:07,587 INFO    MainThread:37036 [wandb_init.py:init():844] calling init triggers
+2026-01-27 03:01:07,587 INFO    MainThread:37036 [wandb_init.py:init():849] wandb.init called with sweep_config: {'save_submission': False, 'svm_C': 0.15286931545949345, 'tfidf_char_max_df': 1, 'tfidf_char_min_df': 3, 'tfidf_char_ngram': [3, 6], 'tfidf_word_max_df': 0.85, 'tfidf_word_min_df': 3, 'tfidf_word_ngram': [1, 5], 'tfidf_word_stopwords': 'None'}
+config: {'project_name': 'DSML - Assignment', 'model_name': 'LinearSVC', 'seed': 42, 'test_size': 0.2, 'preproc_dev': True, 'preproc_eval': True, 'tfidf_word_stopwords': 'english', 'tfidf_analyzer1': 'word', 'tfidf_analyzer2': 'char_wb', 'tfidf_word_ngram': (1, 4), 'tfidf_char_ngram': (3, 5), 'tfidf_word_min_df': 3, 'tfidf_char_min_df': 3, 'tfidf_word_max_df': 1.0, 'tfidf_char_max_df': 1.0, 'tfidf_word_sublinear_tf': True, 'tfidf_char_sublinear_tf': True, 'svm_class_weight': 'balanced', 'svm_C': 0.1, 'CCCV_n_jobs': 4, 'save_submission': True, '_wandb': {'code_path': 'code/main_svm.py'}}
+2026-01-27 03:01:07,587 INFO    MainThread:37036 [wandb_init.py:init():892] starting backend
+2026-01-27 03:01:09,937 INFO    MainThread:37036 [wandb_init.py:init():895] sending inform_init request
+2026-01-27 03:01:09,980 INFO    MainThread:37036 [wandb_init.py:init():903] backend started and connected
+2026-01-27 03:01:09,981 INFO    MainThread:37036 [wandb_run.py:_config_callback():1404] config_cb None None {'save_submission': False, 'svm_C': 0.15286931545949345, 'tfidf_char_max_df': 1, 'tfidf_char_min_df': 3, 'tfidf_char_ngram': [3, 6], 'tfidf_word_max_df': 0.85, 'tfidf_word_min_df': 3, 'tfidf_word_ngram': [1, 5], 'tfidf_word_stopwords': 'None'}
+2026-01-27 03:01:09,981 INFO    MainThread:37036 [wandb_init.py:init():973] updated telemetry
+2026-01-27 03:01:09,983 INFO    MainThread:37036 [wandb_init.py:init():997] communicating run to backend with 90.0 second timeout
+2026-01-27 03:01:10,626 INFO    MainThread:37036 [wandb_init.py:init():1044] starting run threads in backend
+2026-01-27 03:01:10,772 INFO    MainThread:37036 [wandb_run.py:_console_start():2529] atexit reg
+2026-01-27 03:01:10,772 INFO    MainThread:37036 [wandb_run.py:_redirect():2377] redirect: wrap_raw
+2026-01-27 03:01:10,772 INFO    MainThread:37036 [wandb_run.py:_redirect():2446] Wrapping output streams.
+2026-01-27 03:01:10,772 INFO    MainThread:37036 [wandb_run.py:_redirect():2469] Redirects installed.
+2026-01-27 03:01:10,777 INFO    MainThread:37036 [wandb_init.py:init():1084] run started, returning control to user process
+2026-01-27 11:37:03,120 INFO    wandb-AsyncioManager-main:37036 [service_client.py:_forward_responses():80] Reached EOF.
+2026-01-27 11:37:03,121 INFO    wandb-AsyncioManager-main:37036 [mailbox.py:close():137] Closing mailbox, abandoning 1 handles.

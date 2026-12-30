@@ -1,0 +1,7 @@
+{"time":"2026-02-01T03:20:57.018286+01:00","level":"INFO","msg":"stream: starting","core version":"0.24.0"}
+{"time":"2026-02-01T03:20:57.4594333+01:00","level":"INFO","msg":"stream: created new stream","id":"0gzpnhej"}
+{"time":"2026-02-01T03:20:57.4610118+01:00","level":"INFO","msg":"handler: started","stream_id":"0gzpnhej"}
+{"time":"2026-02-01T03:20:57.4615405+01:00","level":"INFO","msg":"stream: started","id":"0gzpnhej"}
+{"time":"2026-02-01T03:20:57.462063+01:00","level":"INFO","msg":"writer: started","stream_id":"0gzpnhej"}
+{"time":"2026-02-01T03:20:57.462063+01:00","level":"INFO","msg":"sender: started","stream_id":"0gzpnhej"}
+{"time":"2026-02-01T03:20:57.8030635+01:00","level":"ERROR","msg":"git repo not found","error":"repository does not exist"}

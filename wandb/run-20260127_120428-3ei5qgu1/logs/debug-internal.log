@@ -1,0 +1,13 @@
+{"time":"2026-01-27T12:04:30.6361393+01:00","level":"INFO","msg":"stream: starting","core version":"0.24.0"}
+{"time":"2026-01-27T12:04:31.319666+01:00","level":"INFO","msg":"stream: created new stream","id":"3ei5qgu1"}
+{"time":"2026-01-27T12:04:31.3202116+01:00","level":"INFO","msg":"handler: started","stream_id":"3ei5qgu1"}
+{"time":"2026-01-27T12:04:31.3207444+01:00","level":"INFO","msg":"stream: started","id":"3ei5qgu1"}
+{"time":"2026-01-27T12:04:31.3207444+01:00","level":"INFO","msg":"writer: started","stream_id":"3ei5qgu1"}
+{"time":"2026-01-27T12:04:31.3207444+01:00","level":"INFO","msg":"sender: started","stream_id":"3ei5qgu1"}
+{"time":"2026-01-27T12:04:31.9016944+01:00","level":"ERROR","msg":"git repo not found","error":"repository does not exist"}
+{"time":"2026-01-27T12:07:44.0903506+01:00","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/files/s349501-politecnico-di-torino/DSML-Assignment/3ei5qgu1/file_stream\": dial tcp: lookup api.wandb.ai: no such host"}
+{"time":"2026-01-27T12:07:46.4729101+01:00","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/files/s349501-politecnico-di-torino/DSML-Assignment/3ei5qgu1/file_stream\": dial tcp: lookup api.wandb.ai: no such host"}
+{"time":"2026-01-27T12:07:51.4992919+01:00","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/files/s349501-politecnico-di-torino/DSML-Assignment/3ei5qgu1/file_stream\": dial tcp: lookup api.wandb.ai: no such host"}
+{"time":"2026-01-27T12:08:00.9337926+01:00","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/files/s349501-politecnico-di-torino/DSML-Assignment/3ei5qgu1/file_stream\": dial tcp: lookup api.wandb.ai: no such host"}
+{"time":"2026-01-27T12:08:31.9013625+01:00","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}
+{"time":"2026-01-27T12:08:46.9020358+01:00","level":"ERROR","msg":"monitor: error sampling metrics: process does not exist"}

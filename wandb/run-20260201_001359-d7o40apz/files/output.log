@@ -1,0 +1,46 @@
+
+Number of NaN values in development dataset: 2161
+
+Number of NaN values after cleansing: 0
+
+Split Balance Difference: 0.0231
+
+Training the model on 80.0% of the data
+
+SGD f1-score macro: 0.7120
+
+Classification report:
+
+              precision    recall  f1-score   support
+
+           0       0.77      0.75      0.76      4655
+           1       0.71      0.82      0.76      1940
+           2       0.81      0.85      0.83      2248
+           3       0.64      0.54      0.59      1988
+           4       0.78      0.95      0.86      1685
+           5       0.62      0.48      0.54      2603
+           6       0.55      0.81      0.65       605
+
+    accuracy                           0.72     15724
+   macro avg       0.70      0.74      0.71     15724
+weighted avg       0.72      0.72      0.72     15724
+
+
+Confusion matrix:
+
+[[3482  209  102  187   78  478  119]
+ [  55 1592  115   54   20   63   41]
+ [  75  134 1903   45   12   22   57]
+ [ 261  131  119 1072  159  164   82]
+ [  14    7    3   28 1605   21    7]
+ [ 592  155   88  258  168 1239  103]
+ [  23   24   19   27    8   13  491]]
+
+Training the model on the entire dataset...
+
+Evaluating...
+
+Saving submission_d7o40apz_SGD.csv locally
+
+Uploading submission_d7o40apz_SGD.csv to WanDB
+wandb: WARNING Linked 1 file into the W&B run directory (hardlinks); call wandb.save again to sync new files.

@@ -1,0 +1,46 @@
+
+Number of NaN values in development dataset: 2161
+
+Number of NaN values after cleansing: 0
+
+Split Balance Difference: 0.0231
+
+Training the model on 80.0% of the data...
+
+Voting Classifier f1-score macro: 0.7105
+
+Classification report:
+
+              precision    recall  f1-score   support
+
+           0       0.76      0.76      0.76      4655
+           1       0.71      0.81      0.75      1940
+           2       0.82      0.84      0.83      2248
+           3       0.63      0.55      0.59      1988
+           4       0.80      0.94      0.87      1685
+           5       0.61      0.46      0.53      2603
+           6       0.57      0.77      0.65       605
+
+    accuracy                           0.72     15724
+   macro avg       0.70      0.73      0.71     15724
+weighted avg       0.72      0.72      0.72     15724
+
+
+Confusion matrix:
+
+[[3540  202   97  183   66  464  103]
+ [  68 1565  122   62   15   69   39]
+ [  84  129 1898   58    7   23   49]
+ [ 293  130  105 1088  141  162   69]
+ [  23   10    5   33 1584   27    3]
+ [ 644  150   84  268  156 1206   95]
+ [  32   23   17   35    6   25  467]]
+
+Training the model on the entire dataset...
+
+Evaluating...
+
+Saving submission_3vlhvf7o_VotingClassifier.csv locally
+
+Uploading submission_3vlhvf7o_VotingClassifier.csv to WanDB
+[34m[1mwandb[0m: [33mWARNING[0m Linked 1 file into the W&B run directory (hardlinks); call wandb.save again to sync new files.

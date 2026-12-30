@@ -1,0 +1,46 @@
+
+Number of NaN values in development dataset: 2161
+
+Number of NaN values after cleansing: 0
+
+Split Balance Difference: 0.0231
+
+Training the model on 80.0% of the data...
+C:\Users\Atabay\miniconda3\Lib\site-packages\sklearn\linear_model\_logistic.py:406: ConvergenceWarning: lbfgs failed to converge after 200 iteration(s) (status=1):
+STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT
+
+Increase the number of iterations to improve the convergence (max_iter=200).
+You might also want to scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+Please also refer to the documentation for alternative solver options:
+    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression
+  n_iter_i = _check_optimize_result(
+
+LR f1-score macro: 0.7011
+
+Classification report:
+
+              precision    recall  f1-score   support
+
+           0       0.76      0.73      0.75      4655
+           1       0.72      0.80      0.76      1940
+           2       0.82      0.83      0.82      2248
+           3       0.59      0.54      0.56      1988
+           4       0.81      0.90      0.85      1685
+           5       0.55      0.51      0.53      2603
+           6       0.58      0.70      0.63       605
+
+    accuracy                           0.71     15724
+   macro avg       0.69      0.72      0.70     15724
+weighted avg       0.71      0.71      0.71     15724
+
+
+Confusion matrix:
+
+[[3413  177   88  209   56  628   84]
+ [  81 1550  105   72   16   83   33]
+ [  89  138 1862   67   10   38   44]
+ [ 267  123  104 1066  133  236   59]
+ [  27    8    3   61 1520   62    4]
+ [ 566  137   77  279  136 1322   86]
+ [  41   22   28   39    6   44  425]]

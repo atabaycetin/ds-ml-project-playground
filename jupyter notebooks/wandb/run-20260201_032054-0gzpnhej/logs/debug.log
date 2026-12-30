@@ -1,0 +1,67 @@
+2026-02-01 03:20:54,249 INFO    MainThread:31048 [wandb_setup.py:_flush():81] Current SDK version is 0.24.0
+2026-02-01 03:20:54,249 INFO    MainThread:31048 [wandb_setup.py:_flush():81] Configure stats pid to 31048
+2026-02-01 03:20:54,249 INFO    MainThread:31048 [wandb_setup.py:_flush():81] Loading settings from environment variables
+2026-02-01 03:20:54,249 INFO    MainThread:31048 [wandb_init.py:setup_run_log_directory():717] Logging user logs to c:\Users\Atabay\PycharmProjects\ds_and_ml_project\jupyter notebooks\wandb\run-20260201_032054-0gzpnhej\logs\debug.log
+2026-02-01 03:20:54,249 INFO    MainThread:31048 [wandb_init.py:setup_run_log_directory():718] Logging internal logs to c:\Users\Atabay\PycharmProjects\ds_and_ml_project\jupyter notebooks\wandb\run-20260201_032054-0gzpnhej\logs\debug-internal.log
+2026-02-01 03:20:54,250 INFO    MainThread:31048 [wandb_init.py:monkeypatch_ipython():636] configuring jupyter hooks <wandb.sdk.wandb_init._WandbInit object at 0x00000181729CD4F0>
+2026-02-01 03:20:54,250 INFO    MainThread:31048 [wandb_init.py:init():844] calling init triggers
+2026-02-01 03:20:54,250 INFO    MainThread:31048 [wandb_init.py:init():849] wandb.init called with sweep_config: {}
+config: {'project_name': 'DSML-Assignment', 'model_name': 'SGDClassifier', 'seed': 42, 'test_size': 0.2, 'preproc_dev': True, 'preproc_eval': True, 'tfidf_word_stopwords': 'english', 'tfidf_analyzer1': 'word', 'tfidf_analyzer2': 'char_wb', 'tfidf_word_ngram': (1, 4), 'tfidf_char_ngram': (3, 5), 'tfidf_word_min_df': 3, 'tfidf_char_min_df': 3, 'tfidf_word_max_df': 1.0, 'tfidf_char_max_df': 1.0, 'tfidf_word_sublinear_tf': True, 'tfidf_char_sublinear_tf': True, 'sgd_class_weight': 'balanced', 'sgd_loss': 'modified_huber', 'sgd_penalty': 'l2', 'sgd_alpha': 0.0001, 'sgd_tol': 1e-05, 'sgd_average': False, 'sgd_learning_rate': 'optimal', 'sgd_eta0': 0.01, 'sgd_early_stopping': False, 'save_submission': True, '_wandb': {'code_path': 'c:/Users/Atabay/PycharmProjects/ds_and_ml_project/jupyter notebooks/main_sgd.ipynb'}}
+2026-02-01 03:20:54,250 INFO    MainThread:31048 [wandb_init.py:init():892] starting backend
+2026-02-01 03:20:56,942 INFO    MainThread:31048 [wandb_init.py:init():895] sending inform_init request
+2026-02-01 03:20:56,980 INFO    MainThread:31048 [wandb_init.py:init():903] backend started and connected
+2026-02-01 03:20:57,074 INFO    MainThread:31048 [wandb_run.py:_label_probe_notebook():1334] probe notebook
+2026-02-01 03:20:57,074 INFO    MainThread:31048 [wandb_init.py:init():973] updated telemetry
+2026-02-01 03:20:57,445 INFO    MainThread:31048 [wandb_init.py:init():997] communicating run to backend with 90.0 second timeout
+2026-02-01 03:20:57,793 INFO    MainThread:31048 [wandb_init.py:init():1044] starting run threads in backend
+2026-02-01 03:20:57,924 INFO    MainThread:31048 [wandb_run.py:_console_start():2529] atexit reg
+2026-02-01 03:20:57,924 INFO    MainThread:31048 [wandb_run.py:_redirect():2377] redirect: wrap_raw
+2026-02-01 03:20:57,924 INFO    MainThread:31048 [wandb_run.py:_redirect():2446] Wrapping output streams.
+2026-02-01 03:20:57,925 INFO    MainThread:31048 [wandb_run.py:_redirect():2469] Redirects installed.
+2026-02-01 03:20:57,934 INFO    MainThread:31048 [wandb_init.py:init():1084] run started, returning control to user process
+2026-02-01 03:20:58,489 INFO    MainThread:31048 [wandb_init.py:_post_run_cell_hook():606] [no run ID] resuming backend
+2026-02-01 03:21:01,356 INFO    MainThread:31048 [jupyter.py:_save_ipynb():371] [no run ID] looking for notebook: c:\Users\Atabay\PycharmProjects\ds_and_ml_project\jupyter notebooks\main_sgd.ipynb
+2026-02-01 03:21:02,757 INFO    MainThread:31048 [wandb_run.py:_config_callback():1404] config_cb None None {'_wandb': {'code_path': 'source-DSML-Assignment-c__Users_Atabay_PycharmProjects_ds_and_ml_project_jupyter_notebooks_main_sgd.ipynb'}}
+2026-02-01 03:21:02,758 INFO    MainThread:31048 [wandb_init.py:_pre_run_cell_hook():592] [no run ID] saved code: <Artifact source-DSML-Assignment-c__Users_Atabay_PycharmProjects_ds_and_ml_project_jupyter_notebooks_main_sgd.ipynb>
+2026-02-01 03:21:02,758 INFO    MainThread:31048 [wandb_init.py:_pre_run_cell_hook():595] [no run ID] pausing backend
+2026-02-01 03:21:02,762 INFO    MainThread:31048 [wandb_init.py:_post_run_cell_hook():606] [no run ID] resuming backend
+2026-02-01 03:21:43,008 INFO    MainThread:31048 [jupyter.py:_save_ipynb():371] [no run ID] looking for notebook: c:\Users\Atabay\PycharmProjects\ds_and_ml_project\jupyter notebooks\main_sgd.ipynb
+2026-02-01 03:21:43,173 INFO    MainThread:31048 [wandb_run.py:_config_callback():1404] config_cb None None {'_wandb': {'code_path': 'source-DSML-Assignment-c__Users_Atabay_PycharmProjects_ds_and_ml_project_jupyter_notebooks_main_sgd.ipynb'}}
+2026-02-01 03:21:43,173 INFO    MainThread:31048 [wandb_init.py:_pre_run_cell_hook():592] [no run ID] saved code: <Artifact source-DSML-Assignment-c__Users_Atabay_PycharmProjects_ds_and_ml_project_jupyter_notebooks_main_sgd.ipynb>
+2026-02-01 03:21:43,173 INFO    MainThread:31048 [wandb_init.py:_pre_run_cell_hook():595] [no run ID] pausing backend
+2026-02-01 03:21:43,663 INFO    MainThread:31048 [wandb_init.py:_post_run_cell_hook():606] [no run ID] resuming backend
+2026-02-01 03:21:45,233 INFO    MainThread:31048 [jupyter.py:_save_ipynb():371] [no run ID] looking for notebook: c:\Users\Atabay\PycharmProjects\ds_and_ml_project\jupyter notebooks\main_sgd.ipynb
+2026-02-01 03:21:45,399 INFO    MainThread:31048 [wandb_run.py:_config_callback():1404] config_cb None None {'_wandb': {'code_path': 'source-DSML-Assignment-c__Users_Atabay_PycharmProjects_ds_and_ml_project_jupyter_notebooks_main_sgd.ipynb'}}
+2026-02-01 03:21:45,400 INFO    MainThread:31048 [wandb_init.py:_pre_run_cell_hook():592] [no run ID] saved code: <Artifact source-DSML-Assignment-c__Users_Atabay_PycharmProjects_ds_and_ml_project_jupyter_notebooks_main_sgd.ipynb>
+2026-02-01 03:21:45,400 INFO    MainThread:31048 [wandb_init.py:_pre_run_cell_hook():595] [no run ID] pausing backend
+2026-02-01 03:21:45,401 INFO    MainThread:31048 [wandb_init.py:_post_run_cell_hook():606] [no run ID] resuming backend
+2026-02-01 03:23:46,947 INFO    MainThread:31048 [jupyter.py:_save_ipynb():371] [no run ID] looking for notebook: c:\Users\Atabay\PycharmProjects\ds_and_ml_project\jupyter notebooks\main_sgd.ipynb
+2026-02-01 03:23:47,129 INFO    MainThread:31048 [wandb_run.py:_config_callback():1404] config_cb None None {'_wandb': {'code_path': 'source-DSML-Assignment-c__Users_Atabay_PycharmProjects_ds_and_ml_project_jupyter_notebooks_main_sgd.ipynb'}}
+2026-02-01 03:23:47,130 INFO    MainThread:31048 [wandb_init.py:_pre_run_cell_hook():592] [no run ID] saved code: <Artifact source-DSML-Assignment-c__Users_Atabay_PycharmProjects_ds_and_ml_project_jupyter_notebooks_main_sgd.ipynb>
+2026-02-01 03:23:47,130 INFO    MainThread:31048 [wandb_init.py:_pre_run_cell_hook():595] [no run ID] pausing backend
+2026-02-01 03:23:47,715 INFO    MainThread:31048 [wandb_init.py:_post_run_cell_hook():606] [no run ID] resuming backend
+2026-02-01 03:23:50,299 INFO    MainThread:31048 [jupyter.py:_save_ipynb():371] [no run ID] looking for notebook: c:\Users\Atabay\PycharmProjects\ds_and_ml_project\jupyter notebooks\main_sgd.ipynb
+2026-02-01 03:23:50,489 INFO    MainThread:31048 [wandb_run.py:_config_callback():1404] config_cb None None {'_wandb': {'code_path': 'source-DSML-Assignment-c__Users_Atabay_PycharmProjects_ds_and_ml_project_jupyter_notebooks_main_sgd.ipynb'}}
+2026-02-01 03:23:50,489 INFO    MainThread:31048 [wandb_init.py:_pre_run_cell_hook():592] [no run ID] saved code: <Artifact source-DSML-Assignment-c__Users_Atabay_PycharmProjects_ds_and_ml_project_jupyter_notebooks_main_sgd.ipynb>
+2026-02-01 03:23:50,489 INFO    MainThread:31048 [wandb_init.py:_pre_run_cell_hook():595] [no run ID] pausing backend
+2026-02-01 03:23:50,490 INFO    MainThread:31048 [wandb_init.py:_post_run_cell_hook():606] [no run ID] resuming backend
+2026-02-01 03:23:50,899 INFO    MainThread:31048 [jupyter.py:_save_ipynb():371] [no run ID] looking for notebook: c:\Users\Atabay\PycharmProjects\ds_and_ml_project\jupyter notebooks\main_sgd.ipynb
+2026-02-01 03:23:51,073 INFO    MainThread:31048 [wandb_run.py:_config_callback():1404] config_cb None None {'_wandb': {'code_path': 'source-DSML-Assignment-c__Users_Atabay_PycharmProjects_ds_and_ml_project_jupyter_notebooks_main_sgd.ipynb'}}
+2026-02-01 03:23:51,073 INFO    MainThread:31048 [wandb_init.py:_pre_run_cell_hook():592] [no run ID] saved code: <Artifact source-DSML-Assignment-c__Users_Atabay_PycharmProjects_ds_and_ml_project_jupyter_notebooks_main_sgd.ipynb>
+2026-02-01 03:23:51,073 INFO    MainThread:31048 [wandb_init.py:_pre_run_cell_hook():595] [no run ID] pausing backend
+2026-02-01 03:25:22,227 INFO    MainThread:31048 [wandb_init.py:_post_run_cell_hook():606] [no run ID] resuming backend
+2026-02-01 03:25:22,246 INFO    MainThread:31048 [jupyter.py:_save_ipynb():371] [no run ID] looking for notebook: c:\Users\Atabay\PycharmProjects\ds_and_ml_project\jupyter notebooks\main_sgd.ipynb
+2026-02-01 03:25:22,457 INFO    MainThread:31048 [wandb_run.py:_config_callback():1404] config_cb None None {'_wandb': {'code_path': 'source-DSML-Assignment-c__Users_Atabay_PycharmProjects_ds_and_ml_project_jupyter_notebooks_main_sgd.ipynb'}}
+2026-02-01 03:25:22,458 INFO    MainThread:31048 [wandb_init.py:_pre_run_cell_hook():592] [no run ID] saved code: <Artifact source-DSML-Assignment-c__Users_Atabay_PycharmProjects_ds_and_ml_project_jupyter_notebooks_main_sgd.ipynb>
+2026-02-01 03:25:22,458 INFO    MainThread:31048 [wandb_init.py:_pre_run_cell_hook():595] [no run ID] pausing backend
+2026-02-01 03:25:22,464 INFO    MainThread:31048 [wandb_init.py:_post_run_cell_hook():606] [no run ID] resuming backend
+2026-02-01 03:25:22,471 INFO    MainThread:31048 [jupyter.py:_save_ipynb():371] [no run ID] looking for notebook: c:\Users\Atabay\PycharmProjects\ds_and_ml_project\jupyter notebooks\main_sgd.ipynb
+2026-02-01 03:25:22,668 INFO    MainThread:31048 [wandb_run.py:_config_callback():1404] config_cb None None {'_wandb': {'code_path': 'source-DSML-Assignment-c__Users_Atabay_PycharmProjects_ds_and_ml_project_jupyter_notebooks_main_sgd.ipynb'}}
+2026-02-01 03:25:22,669 INFO    MainThread:31048 [wandb_init.py:_pre_run_cell_hook():592] [no run ID] saved code: <Artifact source-DSML-Assignment-c__Users_Atabay_PycharmProjects_ds_and_ml_project_jupyter_notebooks_main_sgd.ipynb>
+2026-02-01 03:25:22,669 INFO    MainThread:31048 [wandb_init.py:_pre_run_cell_hook():595] [no run ID] pausing backend
+2026-02-01 03:25:31,420 INFO    MainThread:31048 [wandb_init.py:_post_run_cell_hook():606] [no run ID] resuming backend
+2026-02-01 03:25:31,460 INFO    MainThread:31048 [jupyter.py:_save_ipynb():371] [no run ID] looking for notebook: c:\Users\Atabay\PycharmProjects\ds_and_ml_project\jupyter notebooks\main_sgd.ipynb
+2026-02-01 03:25:31,647 INFO    MainThread:31048 [wandb_run.py:_config_callback():1404] config_cb None None {'_wandb': {'code_path': 'source-DSML-Assignment-c__Users_Atabay_PycharmProjects_ds_and_ml_project_jupyter_notebooks_main_sgd.ipynb'}}
+2026-02-01 03:25:31,647 INFO    MainThread:31048 [wandb_init.py:_pre_run_cell_hook():592] [no run ID] saved code: <Artifact source-DSML-Assignment-c__Users_Atabay_PycharmProjects_ds_and_ml_project_jupyter_notebooks_main_sgd.ipynb>
+2026-02-01 03:25:31,647 INFO    MainThread:31048 [wandb_init.py:_pre_run_cell_hook():595] [no run ID] pausing backend
+2026-02-01 03:25:32,389 INFO    MainThread:31048 [wandb_init.py:_post_run_cell_hook():606] [no run ID] resuming backend

@@ -1,0 +1,13 @@
+{"time":"2026-01-27T13:43:39.3561058+01:00","level":"INFO","msg":"stream: starting","core version":"0.24.0"}
+{"time":"2026-01-27T13:43:39.7931644+01:00","level":"INFO","msg":"stream: created new stream","id":"j0wo13k2"}
+{"time":"2026-01-27T13:43:39.7936867+01:00","level":"INFO","msg":"handler: started","stream_id":"j0wo13k2"}
+{"time":"2026-01-27T13:43:39.794224+01:00","level":"INFO","msg":"writer: started","stream_id":"j0wo13k2"}
+{"time":"2026-01-27T13:43:39.794224+01:00","level":"INFO","msg":"sender: started","stream_id":"j0wo13k2"}
+{"time":"2026-01-27T13:43:39.794224+01:00","level":"INFO","msg":"stream: started","id":"j0wo13k2"}
+{"time":"2026-01-27T13:43:40.1562485+01:00","level":"ERROR","msg":"git repo not found","error":"repository does not exist"}
+{"time":"2026-01-27T13:46:47.2211415+01:00","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2026-01-27T13:46:47.6252326+01:00","level":"INFO","msg":"handler: operation stats","stats":{}}
+{"time":"2026-01-27T13:46:47.629762+01:00","level":"INFO","msg":"stream: closing","id":"j0wo13k2"}
+{"time":"2026-01-27T13:46:47.629762+01:00","level":"INFO","msg":"handler: closed","stream_id":"j0wo13k2"}
+{"time":"2026-01-27T13:46:47.6313734+01:00","level":"INFO","msg":"sender: closed","stream_id":"j0wo13k2"}
+{"time":"2026-01-27T13:46:47.6313734+01:00","level":"INFO","msg":"stream: closed","id":"j0wo13k2"}

@@ -1,0 +1,28 @@
+Training the model on 80.0% of the data
+C:\Users\Atabay\miniconda3\Lib\site-packages\sklearn\utils\validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+LGBM f1-score macro: 0.7047
+
+Classification report:
+
+              precision    recall  f1-score   support
+
+           0       0.80      0.68      0.74      4709
+           1       0.73      0.81      0.77      2118
+           2       0.82      0.82      0.82      2232
+           3       0.55      0.57      0.56      1995
+           4       0.77      0.91      0.84      1715
+           5       0.58      0.53      0.55      2611
+           6       0.54      0.86      0.66       620
+
+    accuracy                           0.71     16000
+   macro avg       0.69      0.74      0.70     16000
+weighted avg       0.71      0.71      0.71     16000
+
+Training the model on the entire dataset
+Evaluating
+C:\Users\Atabay\miniconda3\Lib\site-packages\sklearn\utils\validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+Saving submission.csv locally
+Uploading submission.csv to WanDB
+[34m[1mwandb[0m: [33mWARNING[0m Linked 1 file into the W&B run directory (hardlinks); call wandb.save again to sync new files.

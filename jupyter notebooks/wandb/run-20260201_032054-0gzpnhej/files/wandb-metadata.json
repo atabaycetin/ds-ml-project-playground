@@ -1,0 +1,36 @@
+{
+  "os":  "Windows-11-10.0.26100-SP0",
+  "python":  "CPython 3.12.8",
+  "startedAt":  "2026-02-01T02:20:54.244808Z",
+  "program":  "c:\\Users\\Atabay\\PycharmProjects\\ds_and_ml_project\\jupyter notebooks\\main_sgd.ipynb",
+  "codePath":  "c:\\Users\\Atabay\\PycharmProjects\\ds_and_ml_project\\jupyter notebooks\\main_sgd.ipynb",
+  "codePathLocal":  "main_sgd.ipynb",
+  "email":  "s349501@studenti.polito.it",
+  "root":  "c:\\Users\\Atabay\\PycharmProjects\\ds_and_ml_project\\jupyter notebooks",
+  "host":  "Atabay",
+  "executable":  "c:\\Users\\Atabay\\PycharmProjects\\ds_and_ml_project\\.venv\\Scripts\\python.exe",
+  "cpu_count":  8,
+  "cpu_count_logical":  16,
+  "gpu":  "NVIDIA GeForce RTX 3060 Laptop GPU",
+  "gpu_count":  1,
+  "disk":  {
+    "/":  {
+      "total":  "498810802176",
+      "used":  "425883521024"
+    }
+  },
+  "memory":  {
+    "total":  "34088165376"
+  },
+  "gpu_nvidia":  [
+    {
+      "name":  "NVIDIA GeForce RTX 3060 Laptop GPU",
+      "memoryTotal":  "6442450944",
+      "cudaCores":  3840,
+      "architecture":  "Ampere",
+      "uuid":  "GPU-d825e4c1-1e59-6db2-910f-dad7b77a8e9e"
+    }
+  ],
+  "cudaVersion":  "12.8",
+  "writerId":  "f8ai0mg2lkicekaa5hkdhe1oob6hbimq"
+}

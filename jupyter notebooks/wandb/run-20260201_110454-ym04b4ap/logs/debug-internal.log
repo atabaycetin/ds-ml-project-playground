@@ -1,0 +1,9 @@
+{"time":"2026-02-01T11:04:56.7661563+01:00","level":"INFO","msg":"stream: starting","core version":"0.24.0"}
+{"time":"2026-02-01T11:04:57.1247716+01:00","level":"INFO","msg":"stream: created new stream","id":"ym04b4ap"}
+{"time":"2026-02-01T11:04:57.1247716+01:00","level":"INFO","msg":"handler: started","stream_id":"ym04b4ap"}
+{"time":"2026-02-01T11:04:57.1253787+01:00","level":"INFO","msg":"stream: started","id":"ym04b4ap"}
+{"time":"2026-02-01T11:04:57.1253787+01:00","level":"INFO","msg":"writer: started","stream_id":"ym04b4ap"}
+{"time":"2026-02-01T11:04:57.1253787+01:00","level":"INFO","msg":"sender: started","stream_id":"ym04b4ap"}
+{"time":"2026-02-01T11:04:57.4469587+01:00","level":"ERROR","msg":"git repo not found","error":"repository does not exist"}
+{"time":"2026-02-01T20:03:43.5413201+01:00","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/files/s349501-politecnico-di-torino/DSML-Assignment/ym04b4ap/file_stream\": context deadline exceeded (Client.Timeout exceeded while awaiting headers)"}
+{"time":"2026-02-01T20:04:02.3473004+01:00","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/files/s349501-politecnico-di-torino/DSML-Assignment/ym04b4ap/file_stream\": read tcp 192.168.1.71:60886->35.186.228.49:443: wsarecv: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond."}

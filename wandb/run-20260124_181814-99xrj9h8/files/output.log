@@ -1,0 +1,30 @@
+Training the model on 80.0% of the data
+[LightGBM] [Info] Auto-choosing col-wise multi-threading, the overhead of testing was 10.236597 seconds.
+You can set `force_col_wise=true` to remove the overhead.
+[LightGBM] [Info] Total Bins 4589381
+[LightGBM] [Info] Number of data points in the train set: 63997, number of used features: 75785
+[LightGBM] [Info] Start training from score -1.945910
+[LightGBM] [Info] Start training from score -1.945910
+[LightGBM] [Info] Start training from score -1.945910
+[LightGBM] [Info] Start training from score -1.945910
+[LightGBM] [Info] Start training from score -1.945910
+[LightGBM] [Info] Start training from score -1.945910
+[LightGBM] [Info] Start training from score -1.945910
+Traceback (most recent call last):
+  File "C:\Users\Atabay\PycharmProjects\ds_and_ml_project\main_lightgbm.py", line 121, in <module>
+    model.fit(X_train, y_train)
+  File "C:\Users\Atabay\miniconda3\Lib\site-packages\sklearn\base.py", line 1336, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Atabay\miniconda3\Lib\site-packages\sklearn\pipeline.py", line 621, in fit
+    self._final_estimator.fit(Xt, y, **last_step_params["fit"])
+  File "C:\Users\Atabay\miniconda3\Lib\site-packages\lightgbm\sklearn.py", line 1560, in fit
+    super().fit(
+  File "C:\Users\Atabay\miniconda3\Lib\site-packages\lightgbm\sklearn.py", line 1049, in fit
+    self._Booster = train(
+                    ^^^^^^
+  File "C:\Users\Atabay\miniconda3\Lib\site-packages\lightgbm\engine.py", line 322, in train
+    booster.update(fobj=fobj)
+  File "C:\Users\Atabay\miniconda3\Lib\site-packages\lightgbm\basic.py", line 4155, in update
+    _LIB.LGBM_BoosterUpdateOneIter(
+KeyboardInterrupt

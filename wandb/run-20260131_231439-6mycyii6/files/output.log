@@ -1,0 +1,44 @@
+
+Number of NaN values in development dataset: 2161
+
+Number of NaN values after cleansing: 0
+
+Training the model on 80.0% of the data
+
+SVM f1-score macro: 0.7083
+
+Classification report:
+
+              precision    recall  f1-score   support
+
+           0       0.72      0.81      0.76      4655
+           1       0.72      0.79      0.75      1940
+           2       0.81      0.84      0.82      2248
+           3       0.65      0.53      0.58      1988
+           4       0.81      0.93      0.87      1685
+           5       0.62      0.43      0.51      2603
+           6       0.63      0.70      0.66       605
+
+    accuracy                           0.72     15724
+   macro avg       0.71      0.72      0.71     15724
+weighted avg       0.71      0.72      0.71     15724
+
+
+Confusion matrix:
+
+[[3777  165   89  147   54  355   68]
+ [ 101 1534  126   57   12   82   28]
+ [ 122  121 1880   61    7   21   36]
+ [ 368  131  108 1054  132  149   46]
+ [  33   11    6   33 1565   36    1]
+ [ 797  146   85  229  155 1119   72]
+ [  63   25   18   40    4   34  421]]
+
+Training the model on the entire dataset...
+
+Evaluating...
+
+Saving submission_6mycyii6_SVM.csv locally
+
+Uploading submission_6mycyii6_SVM.csv to WanDB
+wandb: WARNING Linked 1 file into the W&B run directory (hardlinks); call wandb.save again to sync new files.

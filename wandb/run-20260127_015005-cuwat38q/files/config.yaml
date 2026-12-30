@@ -1,0 +1,108 @@
+_wandb:
+    value:
+        cli_version: 0.24.0
+        code_path: code/main_svm.py
+        e:
+            0mq8m4gf8xaibhjuw4hx0ohlrkj9k645:
+                args:
+                    - --save_submission=False
+                    - --svm_C=0.0020681254927689885
+                    - --tfidf_char_max_df=1
+                    - --tfidf_char_min_df=3
+                    - --tfidf_char_ngram=[3, 6]
+                    - --tfidf_word_max_df=1
+                    - --tfidf_word_min_df=2
+                    - --tfidf_word_ngram=[1, 4]
+                    - --tfidf_word_stopwords=english
+                codePath: main_svm.py
+                codePathLocal: main_svm.py
+                cpu_count: 8
+                cpu_count_logical: 16
+                cudaVersion: "12.8"
+                disk:
+                    /:
+                        total: "498810802176"
+                        used: "431434182656"
+                email: s349501@studenti.polito.it
+                executable: C:\Users\Atabay\miniconda3\python.exe
+                gpu: NVIDIA GeForce RTX 3060 Laptop GPU
+                gpu_count: 1
+                gpu_nvidia:
+                    - architecture: Ampere
+                      cudaCores: 3840
+                      memoryTotal: "6442450944"
+                      name: NVIDIA GeForce RTX 3060 Laptop GPU
+                      uuid: GPU-d825e4c1-1e59-6db2-910f-dad7b77a8e9e
+                host: Atabay
+                memory:
+                    total: "34088165376"
+                os: Windows-11-10.0.26100-SP0
+                program: c:\Users\Atabay\PycharmProjects\ds_and_ml_project\main_svm.py
+                python: CPython 3.12.3
+                root: c:\Users\Atabay\PycharmProjects\ds_and_ml_project
+                startedAt: "2026-01-27T00:50:05.762441Z"
+                writerId: 0mq8m4gf8xaibhjuw4hx0ohlrkj9k645
+        m: []
+        python_version: 3.12.3
+        t:
+            "1":
+                - 5
+                - 53
+            "2":
+                - 5
+                - 53
+            "3":
+                - 14
+                - 16
+            "4": 3.12.3
+            "5": 0.24.0
+            "8":
+                - 3
+            "12": 0.24.0
+            "13": windows-amd64
+CCCV_n_jobs:
+    value: 4
+model_name:
+    value: LinearSVC
+preproc_dev:
+    value: true
+preproc_eval:
+    value: true
+project_name:
+    value: DSML - Assignment
+save_submission:
+    value: false
+seed:
+    value: 42
+svm_C:
+    value: 0.0020681254927689885
+svm_class_weight:
+    value: balanced
+test_size:
+    value: 0.2
+tfidf_analyzer1:
+    value: word
+tfidf_analyzer2:
+    value: char_wb
+tfidf_char_max_df:
+    value: 1
+tfidf_char_min_df:
+    value: 3
+tfidf_char_ngram:
+    value:
+        - 3
+        - 6
+tfidf_char_sublinear_tf:
+    value: true
+tfidf_word_max_df:
+    value: 1
+tfidf_word_min_df:
+    value: 2
+tfidf_word_ngram:
+    value:
+        - 1
+        - 4
+tfidf_word_stopwords:
+    value: english
+tfidf_word_sublinear_tf:
+    value: true

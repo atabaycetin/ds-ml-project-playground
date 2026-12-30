@@ -1,0 +1,13 @@
+{"time":"2026-01-30T23:09:07.378846+01:00","level":"INFO","msg":"stream: starting","core version":"0.24.0"}
+{"time":"2026-01-30T23:09:07.7127601+01:00","level":"INFO","msg":"stream: created new stream","id":"scpzh4ts"}
+{"time":"2026-01-30T23:09:07.7127601+01:00","level":"INFO","msg":"handler: started","stream_id":"scpzh4ts"}
+{"time":"2026-01-30T23:09:07.713508+01:00","level":"INFO","msg":"stream: started","id":"scpzh4ts"}
+{"time":"2026-01-30T23:09:07.713508+01:00","level":"INFO","msg":"writer: started","stream_id":"scpzh4ts"}
+{"time":"2026-01-30T23:09:07.713508+01:00","level":"INFO","msg":"sender: started","stream_id":"scpzh4ts"}
+{"time":"2026-01-30T23:09:08.1168622+01:00","level":"ERROR","msg":"git repo not found","error":"repository does not exist"}
+{"time":"2026-01-30T23:12:25.6609142+01:00","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2026-01-30T23:12:25.8859845+01:00","level":"INFO","msg":"handler: operation stats","stats":{}}
+{"time":"2026-01-30T23:12:25.8928358+01:00","level":"INFO","msg":"stream: closing","id":"scpzh4ts"}
+{"time":"2026-01-30T23:12:25.8928358+01:00","level":"INFO","msg":"handler: closed","stream_id":"scpzh4ts"}
+{"time":"2026-01-30T23:12:25.8950882+01:00","level":"INFO","msg":"sender: closed","stream_id":"scpzh4ts"}
+{"time":"2026-01-30T23:12:25.8950882+01:00","level":"INFO","msg":"stream: closed","id":"scpzh4ts"}

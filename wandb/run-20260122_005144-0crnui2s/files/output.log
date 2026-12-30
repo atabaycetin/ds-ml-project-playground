@@ -1,0 +1,77 @@
+0    OPEC Boosts Nigeria&#39;s Oil Revenue By .82m ...
+1    Yearender: Mideast peace roadmap reaches dead-...
+2    Battleground Dispatches for Oct. 5 \\n    (CQP...
+3    Air best to resuscitate newborns BBC Air rathe...
+4    High tech German train crash kills at least on...
+5    Indian connections at this year's Oscars Syfy....
+6    Shifting seas for 'Ocean' (Variety) Yahoo Vari...
+7    Ramos - why I quit Sevilla for Premiership Spu...
+8    Ex-lawmaker charged in terror conspiracy \\n  ...
+9    Opera Star Robert Merrill Dies at 85 ABC Stars...
+dtype: string
+joblib.externals.loky.process_executor._RemoteTraceback:
+"""
+Traceback (most recent call last):
+  File "C:\Users\Atabay\miniconda3\Lib\site-packages\joblib\externals\loky\process_executor.py", line 453, in _process_worker
+    call_item = call_queue.get(block=True, timeout=timeout)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Atabay\miniconda3\Lib\multiprocessing\queues.py", line 108, in get
+    if not self._rlock.acquire(block, timeout):
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Atabay\miniconda3\Lib\site-packages\joblib\parallel.py", line 1682, in _get_outputs
+    yield from self._retrieve()
+  File "C:\Users\Atabay\miniconda3\Lib\site-packages\joblib\parallel.py", line 1784, in _retrieve
+    self._raise_error_fast()
+  File "C:\Users\Atabay\miniconda3\Lib\site-packages\joblib\parallel.py", line 1859, in _raise_error_fast
+    error_job.get_result(self.timeout)
+  File "C:\Users\Atabay\miniconda3\Lib\site-packages\joblib\parallel.py", line 758, in get_result
+    return self._return_or_raise()
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Atabay\miniconda3\Lib\site-packages\joblib\parallel.py", line 773, in _return_or_raise
+    raise self._result
+joblib.externals.loky.process_executor.BrokenProcessPool: A task has failed to un-serialize. Please ensure that the arguments of the function are all picklable.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Atabay\PycharmProjects\ds_and_ml_project\main.py", line 125, in <module>
+    model.fit(X_train, y_train)
+  File "C:\Users\Atabay\miniconda3\Lib\site-packages\sklearn\base.py", line 1336, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Atabay\miniconda3\Lib\site-packages\sklearn\ensemble\_voting.py", line 405, in fit
+    return super().fit(X, transformed_y, **fit_params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Atabay\miniconda3\Lib\site-packages\sklearn\ensemble\_voting.py", line 99, in fit
+    self.estimators_ = Parallel(n_jobs=self.n_jobs)(
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Atabay\miniconda3\Lib\site-packages\sklearn\utils\parallel.py", line 91, in __call__
+    return super().__call__(iterable_with_config_and_warning_filters)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Atabay\miniconda3\Lib\site-packages\joblib\parallel.py", line 2072, in __call__
+    return output if self.return_generator else list(output)
+                                                ^^^^^^^^^^^^
+  File "C:\Users\Atabay\miniconda3\Lib\site-packages\joblib\parallel.py", line 1732, in _get_outputs
+    self._abort()
+  File "C:\Users\Atabay\miniconda3\Lib\site-packages\joblib\parallel.py", line 1646, in _abort
+    backend.abort_everything(ensure_ready=ensure_ready)
+  File "C:\Users\Atabay\miniconda3\Lib\site-packages\joblib\_parallel_backends.py", line 725, in abort_everything
+    self._workers.terminate(kill_workers=True)
+  File "C:\Users\Atabay\miniconda3\Lib\site-packages\joblib\executor.py", line 86, in terminate
+    self.shutdown(kill_workers=kill_workers)
+  File "C:\Users\Atabay\miniconda3\Lib\site-packages\joblib\externals\loky\process_executor.py", line 1327, in shutdown
+    self._executor_manager_thread_wakeup.wakeup()
+  File "C:\Users\Atabay\miniconda3\Lib\site-packages\joblib\externals\loky\process_executor.py", line 133, in wakeup
+    self._writer.send_bytes(b"")
+  File "C:\Users\Atabay\miniconda3\Lib\multiprocessing\connection.py", line 200, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+  File "C:\Users\Atabay\miniconda3\Lib\multiprocessing\connection.py", line 289, in _send_bytes
+    ov, err = _winapi.WriteFile(self._handle, buf, overlapped=True)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt

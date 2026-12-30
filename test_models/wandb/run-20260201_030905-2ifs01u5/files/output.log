@@ -1,0 +1,11 @@
+
+Number of NaN values in development dataset: 2161
+
+Number of NaN values after cleansing: 0
+
+Split Balance Difference: 0.0231
+Traceback (most recent call last):
+  File "C:\Users\Atabay\PycharmProjects\ds_and_ml_project\test_models\main_voting.py", line 145, in <module>
+    n_jobs=run_config["CCCV_n_jobs"]))
+           ~~~~~~~~~~^^^^^^^^^^^^^^^
+KeyError: 'CCCV_n_jobs'

@@ -1,0 +1,24 @@
+2026-02-01 00:13:59,198 INFO    MainThread:27964 [wandb_setup.py:_flush():81] Current SDK version is 0.24.0
+2026-02-01 00:13:59,198 INFO    MainThread:27964 [wandb_setup.py:_flush():81] Configure stats pid to 27964
+2026-02-01 00:13:59,198 INFO    MainThread:27964 [wandb_setup.py:_flush():81] Loading settings from environment variables
+2026-02-01 00:13:59,198 INFO    MainThread:27964 [wandb_init.py:setup_run_log_directory():717] Logging user logs to c:\Users\Atabay\PycharmProjects\ds_and_ml_project\wandb\run-20260201_001359-d7o40apz\logs\debug.log
+2026-02-01 00:13:59,199 INFO    MainThread:27964 [wandb_init.py:setup_run_log_directory():718] Logging internal logs to c:\Users\Atabay\PycharmProjects\ds_and_ml_project\wandb\run-20260201_001359-d7o40apz\logs\debug-internal.log
+2026-02-01 00:13:59,200 INFO    MainThread:27964 [wandb_init.py:init():844] calling init triggers
+2026-02-01 00:13:59,201 INFO    MainThread:27964 [wandb_init.py:init():849] wandb.init called with sweep_config: {}
+config: {'project_name': 'DSML-Assignment', 'model_name': 'SGDClassifier', 'seed': 42, 'test_size': 0.2, 'preproc_dev': True, 'preproc_eval': True, 'tfidf_word_stopwords': 'english', 'tfidf_analyzer1': 'word', 'tfidf_analyzer2': 'char_wb', 'tfidf_word_ngram': (1, 4), 'tfidf_char_ngram': (3, 5), 'tfidf_word_min_df': 3, 'tfidf_char_min_df': 3, 'tfidf_word_max_df': 1.0, 'tfidf_char_max_df': 1.0, 'tfidf_word_sublinear_tf': True, 'tfidf_char_sublinear_tf': True, 'sgd_class_weight': 'balanced', 'sgd_loss': 'modified_huber', 'sgd_penalty': 'l2', 'sgd_alpha': 0.0001, 'sgd_tol': 0.001, 'sgd_early_stopping': False, 'save_submission': True, '_wandb': {'code_path': 'code/test_models/main_sgd'}}
+2026-02-01 00:13:59,201 INFO    MainThread:27964 [wandb_init.py:init():892] starting backend
+2026-02-01 00:14:01,667 INFO    MainThread:27964 [wandb_init.py:init():895] sending inform_init request
+2026-02-01 00:14:01,707 INFO    MainThread:27964 [wandb_init.py:init():903] backend started and connected
+2026-02-01 00:14:01,738 INFO    MainThread:27964 [wandb_init.py:init():973] updated telemetry
+2026-02-01 00:14:01,740 INFO    MainThread:27964 [wandb_init.py:init():997] communicating run to backend with 90.0 second timeout
+2026-02-01 00:14:02,418 INFO    MainThread:27964 [wandb_init.py:init():1044] starting run threads in backend
+2026-02-01 00:14:02,708 INFO    MainThread:27964 [wandb_run.py:_console_start():2529] atexit reg
+2026-02-01 00:14:02,708 INFO    MainThread:27964 [wandb_run.py:_redirect():2377] redirect: wrap_raw
+2026-02-01 00:14:02,708 INFO    MainThread:27964 [wandb_run.py:_redirect():2446] Wrapping output streams.
+2026-02-01 00:14:02,708 INFO    MainThread:27964 [wandb_run.py:_redirect():2469] Redirects installed.
+2026-02-01 00:14:02,714 INFO    MainThread:27964 [wandb_init.py:init():1084] run started, returning control to user process
+2026-02-01 00:16:01,031 INFO    MainThread:27964 [wandb_run.py:_finish():2295] finishing run s349501-politecnico-di-torino/DSML-Assignment/d7o40apz
+2026-02-01 00:16:01,031 INFO    MainThread:27964 [wandb_run.py:_atexit_cleanup():2494] got exitcode: 0
+2026-02-01 00:16:01,031 INFO    MainThread:27964 [wandb_run.py:_restore():2476] restore
+2026-02-01 00:16:01,032 INFO    MainThread:27964 [wandb_run.py:_restore():2482] restore done
+2026-02-01 00:16:01,966 INFO    MainThread:27964 [wandb_run.py:_footer_sync_info():3870] logging synced files

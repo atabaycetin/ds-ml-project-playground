@@ -1,0 +1,24 @@
+Training the model on 80% of the data
+Voting Classifier f1-score macro: 0.6938
+
+Classification report:
+
+              precision    recall  f1-score   support
+
+           0       0.76      0.66      0.71      4709
+           1       0.72      0.80      0.76      2118
+           2       0.79      0.81      0.80      2232
+           3       0.58      0.52      0.55      1995
+           4       0.78      0.94      0.85      1715
+           5       0.53      0.50      0.52      2611
+           6       0.56      0.83      0.67       620
+
+    accuracy                           0.69     16000
+   macro avg       0.68      0.72      0.69     16000
+weighted avg       0.69      0.69      0.69     16000
+
+Training the model on the entire dataset
+Evaluating
+Saving submission.csv locally
+Uploading submission.csv to WanDB
+[34m[1mwandb[0m: [33mWARNING[0m Linked 1 file into the W&B run directory (hardlinks); call wandb.save again to sync new files.

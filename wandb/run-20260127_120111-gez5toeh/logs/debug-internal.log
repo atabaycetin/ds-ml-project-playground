@@ -1,0 +1,14 @@
+{"time":"2026-01-27T12:01:14.0148035+01:00","level":"INFO","msg":"stream: starting","core version":"0.24.0"}
+{"time":"2026-01-27T12:01:14.4854298+01:00","level":"INFO","msg":"stream: created new stream","id":"gez5toeh"}
+{"time":"2026-01-27T12:01:14.4854298+01:00","level":"INFO","msg":"handler: started","stream_id":"gez5toeh"}
+{"time":"2026-01-27T12:01:14.4864921+01:00","level":"INFO","msg":"stream: started","id":"gez5toeh"}
+{"time":"2026-01-27T12:01:14.4864921+01:00","level":"INFO","msg":"sender: started","stream_id":"gez5toeh"}
+{"time":"2026-01-27T12:01:14.4864921+01:00","level":"INFO","msg":"writer: started","stream_id":"gez5toeh"}
+{"time":"2026-01-27T12:01:14.9284695+01:00","level":"ERROR","msg":"git repo not found","error":"repository does not exist"}
+{"time":"2026-01-27T12:02:30.7487765+01:00","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/files/s349501-politecnico-di-torino/DSML-Assignment/gez5toeh/file_stream\": write tcp 192.168.1.71:61898->35.186.228.49:443: wsasend: An existing connection was forcibly closed by the remote host."}
+{"time":"2026-01-27T12:03:45.7493291+01:00","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/files/s349501-politecnico-di-torino/DSML-Assignment/gez5toeh/file_stream\": write tcp 192.168.1.71:56742->35.186.228.49:443: wsasend: An established connection was aborted by the software in your host machine."}
+{"time":"2026-01-27T12:04:14.7748195+01:00","level":"INFO","msg":"stream: closing","id":"gez5toeh"}
+{"time":"2026-01-27T12:04:15.4111491+01:00","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2026-01-27T12:04:15.6175852+01:00","level":"INFO","msg":"handler: closed","stream_id":"gez5toeh"}
+{"time":"2026-01-27T12:04:15.6186943+01:00","level":"INFO","msg":"sender: closed","stream_id":"gez5toeh"}
+{"time":"2026-01-27T12:04:15.6186943+01:00","level":"INFO","msg":"stream: closed","id":"gez5toeh"}

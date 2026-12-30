@@ -1,0 +1,88 @@
+_wandb:
+    value:
+        cli_version: 0.24.0
+        code_path: code/main_lightgbm.py
+        e:
+            qhl1ufc4u5tf8ykyg6k6xy9nccdqnb7e:
+                codePath: main_lightgbm.py
+                codePathLocal: main_lightgbm.py
+                cpu_count: 8
+                cpu_count_logical: 16
+                cudaVersion: "12.8"
+                disk:
+                    /:
+                        total: "498810802176"
+                        used: "428942131200"
+                email: s349501@studenti.polito.it
+                executable: C:\Users\Atabay\miniconda3\python.exe
+                gpu: NVIDIA GeForce RTX 3060 Laptop GPU
+                gpu_count: 1
+                gpu_nvidia:
+                    - architecture: Ampere
+                      cudaCores: 3840
+                      memoryTotal: "6442450944"
+                      name: NVIDIA GeForce RTX 3060 Laptop GPU
+                      uuid: GPU-d825e4c1-1e59-6db2-910f-dad7b77a8e9e
+                host: Atabay
+                memory:
+                    total: "34088165376"
+                os: Windows-11-10.0.26100-SP0
+                program: C:\Users\Atabay\PycharmProjects\ds_and_ml_project\main_lightgbm.py
+                python: CPython 3.12.3
+                root: C:\Users\Atabay\PycharmProjects\ds_and_ml_project
+                startedAt: "2026-01-24T17:18:14.078134Z"
+                writerId: qhl1ufc4u5tf8ykyg6k6xy9nccdqnb7e
+        m: []
+        python_version: 3.12.3
+        t:
+            "1":
+                - 1
+                - 5
+                - 8
+                - 53
+            "2":
+                - 1
+                - 5
+                - 8
+                - 53
+            "3":
+                - 13
+                - 16
+            "4": 3.12.3
+            "5": 0.24.0
+            "8":
+                - 3
+            "12": 0.24.0
+            "13": windows-amd64
+analyzer:
+    value: char_wb
+lgbm_class_weight:
+    value: balanced
+lgbm_learning_rate:
+    value: 0.1
+lgbm_n_estimators:
+    value: 100
+lgbm_num_leaves:
+    value: 31
+model_name:
+    value: LGBMClassifier
+preproc_dev:
+    value: true
+preproc_eval:
+    value: true
+project_name:
+    value: DSML - Assignment
+seed:
+    value: 42
+test_size:
+    value: 0.2
+tfidf_char_ngram:
+    value:
+        - 3
+        - 5
+tfidf_min_df:
+    value: 3
+tfidf_word_ngram:
+    value:
+        - 1
+        - 3

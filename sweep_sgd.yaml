@@ -1,0 +1,17 @@
+program: main_sgd.py
+method: bayes
+metric:
+  name: f1_macro
+  goal: maximize
+
+parameters:
+  sgd_alpha:
+    values: [3e-5, 1e-4, 3e-4, 1e-3]
+  sgd_learning_rate:
+    values: ['optimal', 'adaptive']
+  sgd_eta0:
+    values: [0.01]
+  sgd_average:
+    values: [True, False]
+  sgd_early_stopping:
+    values: [True, False]

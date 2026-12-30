@@ -1,0 +1,15 @@
+{"time":"2026-01-27T03:01:09.9819878+01:00","level":"INFO","msg":"stream: starting","core version":"0.24.0"}
+{"time":"2026-01-27T03:01:10.3109733+01:00","level":"INFO","msg":"stream: created new stream","id":"hebl9ip2"}
+{"time":"2026-01-27T03:01:10.3114877+01:00","level":"INFO","msg":"handler: started","stream_id":"hebl9ip2"}
+{"time":"2026-01-27T03:01:10.3114877+01:00","level":"INFO","msg":"stream: started","id":"hebl9ip2"}
+{"time":"2026-01-27T03:01:10.3120859+01:00","level":"INFO","msg":"sender: started","stream_id":"hebl9ip2"}
+{"time":"2026-01-27T03:01:10.3120859+01:00","level":"INFO","msg":"writer: started","stream_id":"hebl9ip2"}
+{"time":"2026-01-27T03:01:10.629172+01:00","level":"ERROR","msg":"git repo not found","error":"repository does not exist"}
+{"time":"2026-01-27T11:36:55.3572832+01:00","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/files/s349501-politecnico-di-torino/DSML-Assignment/hebl9ip2/file_stream\": net/http: request canceled (Client.Timeout exceeded while awaiting headers)"}
+{"time":"2026-01-27T11:37:03.1249766+01:00","level":"INFO","msg":"stream: closing","id":"hebl9ip2"}
+{"time":"2026-01-27T11:37:16.0043694+01:00","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/files/s349501-politecnico-di-torino/DSML-Assignment/hebl9ip2/file_stream\": read tcp 192.168.1.71:54416->35.186.228.49:443: wsarecv: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond."}
+{"time":"2026-01-27T11:37:26.4367822+01:00","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/graphql\": read tcp 192.168.1.71:54409->35.186.228.49:443: wsarecv: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond."}
+{"time":"2026-01-27T11:37:29.7792991+01:00","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2026-01-27T11:37:30.2060788+01:00","level":"INFO","msg":"handler: closed","stream_id":"hebl9ip2"}
+{"time":"2026-01-27T11:37:30.2095636+01:00","level":"INFO","msg":"sender: closed","stream_id":"hebl9ip2"}
+{"time":"2026-01-27T11:37:30.2095636+01:00","level":"INFO","msg":"stream: closed","id":"hebl9ip2"}
